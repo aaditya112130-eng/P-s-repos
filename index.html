@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Little World for You</title>
+<style>
+:root{--pink:#f8dce5;--rose:#b94f72;--ink:#49343d;--cream:#fffaf7}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:var(--ink);background:var(--cream)}
+nav{position:sticky;top:0;background:#fffaf7eF;backdrop-filter:blur(10px);display:flex;justify-content:center;gap:18px;padding:14px 8px;z-index:2;border-bottom:1px solid #f2e3e7}
+nav a{color:var(--rose);text-decoration:none;font-size:.88rem;font-weight:650}
+.hero{min-height:85vh;display:grid;place-items:center;text-align:center;padding:55px 22px;background:radial-gradient(circle at 15% 20%,#fff 0 7%,transparent 8%),linear-gradient(145deg,#fbe7ed,#fff5ed 65%,#f8dce5)}
+.wrap{max-width:850px;margin:auto;padding:55px 20px}
+.eyebrow{letter-spacing:.16em;text-transform:uppercase;color:var(--rose);font-size:.75rem;font-weight:750}
+h1{font-family:Georgia,serif;font-weight:500;font-size:clamp(2.8rem,9vw,5.4rem);line-height:1.02;margin:15px 0}
+h2{font-family:Georgia,serif;font-weight:500;font-size:2.2rem;margin:8px 0 14px}
+p{line-height:1.7;color:#735d65}
+.btn{display:inline-block;border:0;border-radius:30px;padding:13px 22px;background:var(--rose);color:white;text-decoration:none;font-weight:700;cursor:pointer;margin:8px}
+.btn.alt{background:white;color:var(--rose);border:1px solid #e9bdca}
+.heart{font-size:1.5rem;color:var(--rose);animation:pulse 1.5s infinite}@keyframes pulse{50%{transform:scale(1.2)}}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin-top:25px}
+.card{background:white;border:1px solid #f1e1e6;border-radius:20px;padding:22px;box-shadow:0 8px 25px #9b63700d}
+.photo{height:150px;border-radius:14px;background:linear-gradient(135deg,#f6cbd8,#f9eee5);display:grid;place-items:center;color:#9e6075;font-size:2rem;margin-bottom:14px}
+.tag{font-size:.75rem;color:var(--rose);font-weight:700}
+.timeline{border-left:2px solid #e9bdca;margin:25px 0 0 10px;padding-left:22px}
+.event{margin:0 0 25px;position:relative}.event:before{content:"";position:absolute;left:-29px;top:5px;width:12px;height:12px;border-radius:50%;background:var(--rose)}
+.note{background:#fff;border-radius:22px;padding:28px;max-width:650px;margin:25px auto;box-shadow:0 10px 35px #9b637012}
+footer{text-align:center;padding:35px 15px;background:#fbe7ed;color:#805969;font-size:.9rem}
+section{scroll-margin-top:65px}
+small{color:#987d86}
+</style>
+</head>
+<body>
+<nav><a href="#home">Home</a><a href="#memories">Memories</a><a href="#timeline">Our story</a><a href="#letter">A note</a></nav>
+<header class="hero" id="home"><div>
+<div class="heart">♥</div><div class="eyebrow">A tiny corner of the internet</div>
+<h1>Hey, <span style="color:#b94f72">[Her Name]</span> ✨</h1>
+<p>Some people make ordinary days feel a little more special.<br>This little page is a collection of moments I wanted to keep.</p>
+<a class="btn" href="#memories">Come on in ↓</a>
+</div></header>
+<section class="wrap" id="memories"><div class="eyebrow">The little things</div><h2>Memories I keep replaying</h2><p>Replace these sample cards with real moments, photos, and details only the two of you would recognise.</p>
+<div class="grid">
+<div class="card"><div class="photo">📸</div><div class="tag">MEMORY 01</div><h3>[That funny day]</h3><p>[Add what happened and why it still makes you smile.]</p></div>
+<div class="card"><div class="photo">🌷</div><div class="tag">MEMORY 02</div><h3>[A small moment]</h3><p>[A conversation, a shared joke, or a kind thing she did.]</p></div>
+<div class="card"><div class="photo">🌙</div><div class="tag">MEMORY 03</div><h3>[A day to remember]</h3><p>[Write a short, honest memory in your own words.]</p></div>
+</div></section>
+<section class="wrap" id="timeline" style="background:#fff5f7;max-width:none"><div style="max-width:810px;margin:auto"><div class="eyebrow">A few chapters</div><h2>Our little timeline</h2><div class="timeline">
+<div class="event"><div class="tag">[DATE / MONTH]</div><h3>When we first met</h3><p>[Where it happened and what you remember most.]</p></div>
+<div class="event"><div class="tag">[DATE / MONTH]</div><h3>The inside joke</h3><p>[Tell the story behind a joke or phrase you both know.]</p></div>
+<div class="event"><div class="tag">[DATE / MONTH]</div><h3>A moment that mattered</h3><p>[Describe something thoughtful or meaningful.]</p></div>
+</div></div></section>
+<section class="wrap" id="letter"><div class="eyebrow">A little note</div><h2>Something I wanted to say</h2>
+<div class="note"><p>Dear [Her Name],</p><p>I made this because I wanted to show you that the little moments we've shared mean a lot to me. I admire your [quality], and I always enjoy [something you genuinely enjoy doing together].</p><p>I'd like to get to know you even better, if that's something you'd like too. No pressure to feel the same or answer right away. Whatever your answer, I'll respect it.</p><p>— [Your Name] 💗</p></div>
+<div style="text-align:center"><button class="btn" onclick="document.getElementById('surprise').hidden=false">One tiny surprise</button><p id="surprise" hidden>You're appreciated. That's the whole surprise. 🌸</p></div>
+</section>
+<footer>Made with care, one memory at a time. <span class="heart">♥</span><br><small>Template text in [brackets] is there for you to customise.</small></footer>
+</body></html>
